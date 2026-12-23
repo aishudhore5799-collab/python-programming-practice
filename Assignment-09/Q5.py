@@ -1,4 +1,4 @@
-# Q5 - Write a program which accepts one numberand checks wheather it is divisible by 3 and 5 
+# Q5 - Write a program which accepts one number and checks wheather it is divisible by 3 and 5 
 
 def Divisible(Value):
     if (Value % 3 == 0 and Value % 5 == 0):
