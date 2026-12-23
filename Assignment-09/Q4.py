@@ -1,4 +1,4 @@
-# Q4 - Write a programs which accepts one numbers and prints cube of that number
+# Q4 - Write a programs which accepts one numbers and print cube of that number
 
 def Cube(Value):
     return Value * Value * Value
