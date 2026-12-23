@@ -1,4 +1,4 @@
-# Q5 - Write a programs which accepts one number and prints all odd nubers till tha number.
+# Q5 - Write a programs which accepts one number and prints all odd numbers till that number.
 
 def PrintOdd(No):
     result = " "
