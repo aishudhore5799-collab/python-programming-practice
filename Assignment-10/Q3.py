@@ -1,4 +1,4 @@
-# Q3 - Write aprograms which acceptsvone numbers and print Factorial of that numbers.
+# Q3 - Write a programs which accepts one numbers and print Factorial of that numbers.
 def Factorial(No):
     if (No == 0):
         return 1
